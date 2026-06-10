@@ -1,0 +1,7 @@
+include README.md
+include LICENSE
+include CHANGELOG.md
+recursive-include src/codegraph_cli *.py
+recursive-include tests *.py
+global-exclude __pycache__
+global-exclude *.py[co]
